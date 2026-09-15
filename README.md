@@ -27,9 +27,10 @@ I'm an undergraduate student pursuing a **Bachelor of Engineering in Computer Sc
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yuvaranjan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Yuvaranjan's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuvaranjan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuvaranjan&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="60%" />
 </p>
+
+
 
 ---
 
@@ -39,7 +40,7 @@ I'm an undergraduate student pursuing a **Bachelor of Engineering in Computer Sc
 
 <div align="left">
   <!-- Add your social links or badges here -->
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+  <a href="https://www.linkedin.com/in/yuvaranjan-n/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
 </div>
