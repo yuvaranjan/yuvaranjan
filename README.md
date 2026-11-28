@@ -26,13 +26,20 @@ I'm an undergraduate student pursuing a **Bachelor of Engineering in Computer Sc
 
 ### 📊 GitHub Stats
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuvaranjan&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="60%" />
-</p>
+</p> -->
+
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuvaranjan&theme=transparent&hide_border=true" width="55%" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuvaranjan&background=45,161822,1f2335&border=2f3549&border_radius=12&stroke=2f3549&ring=7aa2f7&fire=bb9af7&currStreakNum=ffffff&sideNums=7aa2f7&currStreakLabel=bb9af7&sideLabels=a9b1d6&dates=73daca" alt="GitHub Streak" width="60%" />
 </p>
+
+
+
+<!-- <p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuvaranjan&background=161b22&border=30363d&border_radius=12&stroke=30363d&ring=58a6ff&fire=58a6ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" width="60%" />
+</p> -->
 
 
 
