@@ -30,6 +30,24 @@ I'm an undergraduate student pursuing a **Bachelor of Engineering in Computer Sc
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuvaranjan&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="60%" />
 </p>
 
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yuvaranjan&show_icons=true&theme=transparent&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuvaranjan&theme=transparent&hide_border=true" height="165" alt="GitHub Streak" />
+</p>
+
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=yuvaranjan&show_icons=true&theme=transparent&hide_border=true" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuvaranjan&layout=compact&theme=transparent&hide_border=true" height="160" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuvaranjan&theme=transparent&hide_border=true" width="55%" alt="GitHub Streak" />
+</p>
+
 
 
 ---
